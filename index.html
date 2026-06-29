@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MovieFlix - 현재 상영 중</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- 헤더 -->
+<header id="header">
+  <a class="logo" href="#">MOVIEFLIX</a>
+  <ul class="nav-links">
+    <li><a href="#">홈</a></li>
+    <li><a href="#">TV 프로그램</a></li>
+    <li><a href="#">영화</a></li>
+    <li><a href="#">NEW! 요즘 대세</a></li>
+    <li><a href="#">내가 찜한 리스트</a></li>
+  </ul>
+</header>
+
+<!-- 히어로 배너 -->
+<section id="hero">
+  <div id="hero-bg"></div>
+  <div class="hero-content">
+    <h1 class="hero-title" id="hero-title">로딩 중...</h1>
+    <div class="hero-rating" id="hero-rating"></div>
+    <p class="hero-overview" id="hero-overview"></p>
+    <button class="btn-play" id="hero-btn">
+      ▶ &nbsp;재생
+    </button>
+  </div>
+</section>
+
+<!-- 현재 상영 중 섹션 -->
+<section class="section">
+  <h2 class="section-title">🎬 현재 상영 중인 영화</h2>
+  <div class="slider-wrapper">
+    <button class="slider-btn prev" onclick="slide('movie-row', -1)">&#8249;</button>
+    <div class="movie-row" id="movie-row"></div>
+    <button class="slider-btn next" onclick="slide('movie-row', 1)">&#8250;</button>
+  </div>
+</section>
+
+<!-- 평점 높은 영화 섹션 -->
+<section class="section">
+  <h2 class="section-title">⭐ 평점 높은 순</h2>
+  <div class="slider-wrapper">
+    <button class="slider-btn prev" onclick="slide('top-row', -1)">&#8249;</button>
+    <div class="movie-row" id="top-row"></div>
+    <button class="slider-btn next" onclick="slide('top-row', 1)">&#8250;</button>
+  </div>
+</section>
+
+<!-- 상세 모달 -->
+<div id="modal-overlay">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <img class="modal-backdrop" id="modal-img" src="" alt="" />
+    <div class="modal-body">
+      <h2 class="modal-title" id="modal-title"></h2>
+      <div class="modal-meta" id="modal-meta"></div>
+      <p class="modal-overview" id="modal-overview"></p>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
